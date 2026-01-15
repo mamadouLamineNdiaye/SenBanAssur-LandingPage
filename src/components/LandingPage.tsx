@@ -44,10 +44,10 @@ export default function LandingPage({ onBankSubmit }: LandingPageProps) {
         </div>
 
         <div className="text-center mt-12 mb-16">
-          <h1 className="text-6xl md:text-7xl font-light text-white mb-8">
+          <h1 className="font-montserrat text-6xl md:text-7xl font-light text-white mb-8">
             Bienvenue sur
           </h1>
-          <h2 className="text-6xl md:text-8xl font-bold text-[#2faa5e] mb-24">
+          <h2 className="font-monsterrat text-6xl md:text-8xl font-bold text-[#2faa5e] mb-24">
             SenBancAssur
           </h2>
           <div className="w-full max-w-3xl mx-auto border-t-4 border-white"></div>

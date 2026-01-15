@@ -30,12 +30,12 @@ export default function LoginPage({ bankName }: LoginPageProps) {
             </div>
 
             <h1 className="text-4xl font-bold mb-4">
-              <span className="text-gray-800">Sen</span>
-              <span className="text-[#2faa5e]">Banc</span>
-              <span className="text--gray-800">Assur</span>
+              <span className="font-monsterrat text-gray-800">Sen</span>
+              <span className="font-monsterrat text-[#2faa5e]">Banc</span>
+              <span className="font-monsterrat text--gray-800">Assur</span>
             </h1>
 
-            <p className="text-gray-600 text-lg mb-8">
+            <p className="font-monsterrat text-gray-600 text-lg mb-8">
               Plateforme de Bancassurance B2B
             </p>
 
@@ -50,7 +50,7 @@ export default function LoginPage({ bankName }: LoginPageProps) {
               </div>
             </div>
 
-            <p className="text-gray-500 italic">
+            <p className="font-monsterrat text-gray-600 italic">
               Connectez-vous pour accéder à votre espace de travail
             </p>
         </div>
@@ -71,9 +71,9 @@ export default function LoginPage({ bankName }: LoginPageProps) {
             </h2>
 
             <div className="flex items-center justify-center gap-2 mb-8">
-              <span className="text-gray-500">Accédez à votre compte</span>
+              <span className="font-monsterrat text-gray-500">Accédez à votre compte</span>
               <span className="text-gray-400">|</span>
-              <span className="text-gray-700 font-medium">{bankName}</span>
+              <span className="font-monsterrat text-gray-700 font-medium">{bankName}</span>
             </div>
 
             <form onSubmit={handleSubmit}>
@@ -141,13 +141,11 @@ export default function LoginPage({ bankName }: LoginPageProps) {
                     <path strokeLinecap="round" strokeLinejoin="round" d="M9 15 3 9m0 0 6-6M3 9h12a6 6 0 0 1 0 12h-3" />
                   </svg>
                   <div>
-                    &nbsp;&nbsp;&nbsp;Retour à l'accueil
+                    &nbsp;&nbsp;&nbsp;<span className='font-monsterrat'>Retour à l'accueil </span>
                   </div>
                 </div>
                 
               </a>
-              
-
             </form>
           </div>
         </div>

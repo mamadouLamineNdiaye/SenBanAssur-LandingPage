@@ -31,7 +31,7 @@ export default function BankModal({ onClose, onSubmit }: BankModalProps) {
           <X size={24} />
         </button>
 
-        <h2 className="text-2xl font-bold text-gray-800 mb-8">
+        <h2 className="font-dela-gothic text-xl font-bold text-gray-800 mb-8">
           IDENTIFICATION
         </h2>
         {/* <p className="text-gray-600 mb-6">
