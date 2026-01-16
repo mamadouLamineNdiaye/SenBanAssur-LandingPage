@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import BankModal from './BankModal';
 import logo from '../assets/logo_senassurancevie.png'
-import backgroundImage from '../assets/landing_page_background.jpg'
+import backgroundImage from '../assets/landing_page_background.png'
 
 interface LandingPageProps {
   onBankSubmit: (bank: string) => void;

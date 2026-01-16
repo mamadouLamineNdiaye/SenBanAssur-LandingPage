@@ -52,7 +52,7 @@ export default function BankModal({ onClose, onSubmit }: BankModalProps) {
               value={bankName}
               onChange={handleChange}
               placeholder="Écrivez le sigle de votre compagnie"
-              className="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#8bc34a] focus:outline-none transition-colors text-lg font-semibold"
+              className="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2faa5e] focus:outline-none transition-colors text-lg font-semibold"
               autoFocus
               required
             />
@@ -68,7 +68,7 @@ export default function BankModal({ onClose, onSubmit }: BankModalProps) {
             </button>
             <button
               type="submit"
-              className="flex-1 px-6 py-2 bg-[#8bc34a] text-white rounded-lg hover:bg-[#7cb342] transition-colors font-medium shadow-md"
+              className="flex-1 px-6 py-2 bg-[#f58f1e] text-white rounded-lg hover:bg-[#2faa5e] transition-colors font-medium shadow-md"
             >
               Continuer
             </button>
